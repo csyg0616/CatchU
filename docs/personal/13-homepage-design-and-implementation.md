@@ -6,7 +6,7 @@
 ## 설계 및 구조
 기존 소개 첫 구현은 leechaeah. 11/15 손그림과 AI 활용 11~60 HTML 검토본, #642 제품 구현. #676 디자인 자료만, #684 등 공통 스타일 후속 적용, #702 PC 홈. 모바일 전면 적용 보류.
 
-![시안 비교](https://raw.githubusercontent.com/JminAILab/CatchU/0d5214eb3c1577ca6a4bd9ae82f70cf12884fab1/docs/design/2026-12-07-work-design-records/home-intro-design/images/intro-11-vs-60.jpg)
+![시안 비교](../design/2026-12-07-work-design-records/home-intro-design/images/intro-11-vs-60.jpg)
 
 ```mermaid
 flowchart TD
@@ -27,7 +27,7 @@ Scope 역순 cleanup, 예외 격리, frame 중복 예약 방지. DemoClock 7장�
 ## 회원 홈
 760px 이상 PC, 계정→다음 행동→미리보기→이용 방법. 기존 업무 상태 유지. 조회 실패와 미연결 분리. 미리보기 가시성 및 탭 비활성 정지. 폭 경계에서 펼침 초기화 한계.
 
-![회원 홈](https://raw.githubusercontent.com/JminAILab/CatchU/0d5214eb3c1577ca6a4bd9ae82f70cf12884fab1/docs/design/2026-12-07-work-design-records/home-intro-design/images/home-after-702.png)
+![회원 홈](../design/2026-12-07-work-design-records/home-intro-design/images/home-after-702.png)
 
 ## 검증
 #642 1175 통과, desktop/mobile 19/19(에뮬레이션 포함), 실제 기기 전수 아님. #702 실제 탭19/20(17ms 차이), 모의20/20, 캡처 포함6/25 실패 vs 제외0/25. 12/7 팀장 Mac Safari 별도 확인. #676 로고 중복 제거 3853612→83592 bytes(97.8%), intro Base64→WOFF2 3033531→289953 bytes(90.44%): 시안 파일 크기이지 운영 속도 아님. 실제 FPS/LCP 미측정.
